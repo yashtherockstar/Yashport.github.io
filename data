@@ -1,0 +1,60 @@
+import React, { useState } from 'react';
+import { 
+  BarChart2, 
+  Database, 
+  PieChart, 
+  Code, 
+  Terminal, 
+  Linkedin, 
+  Github, 
+  Mail, 
+  FileText, 
+  ExternalLink, 
+  ChevronRight,
+  Download,
+  Brain
+} from 'lucide-react';
+
+const Portfolio = () => {
+  const [activeFilter, setActiveFilter] = useState('All');
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+
+  // --- MOCK DATA ---
+  
+  const personalInfo = {
+    name: "Alex Analyst",
+    title: "Data Analyst & Insight Strategist",
+    bio: "I transform complex datasets into actionable business strategies. Specializing in predictive modeling, interactive dashboards, and SQL optimization.",
+    email: "alex@example.com",
+    linkedin: "#",
+    github: "#"
+  };
+
+  const skills = [
+    { category: "Analysis & Code", icon: <Code size={20} />, items: ["Python (Pandas, NumPy)", "R", "SQL", "Excel (VBA)"] },
+    { category: "Visualization", icon: <PieChart size={20} />, items: ["Tableau", "Power BI", "Looker", "D3.js"] },
+    { category: "Databases", icon: <Database size={20} />, items: ["PostgreSQL", "Snowflake", "BigQuery", "MongoDB"] },
+    { category: "Machine Learning", icon: <Brain size={20} />, items: ["Scikit-Learn", "Regression Models", "Clustering", "NLP"] }
+  ];
+
+  const experience = [
+    {
+      role: "Senior Data Analyst",
+      company: "TechFlow Solutions",
+      period: "2021 - Present",
+      description: "Led a team of 3 analysts to optimize marketing spend, resulting in a 15% ROI increase. developed automated ETL pipelines using Python and Airflow."
+    },
+    {
+      role: "Junior Data Analyst",
+      company: "Retail Giant Corp",
+      period: "2019 - 2021",
+      description: "Maintained critical sales dashboards in Power BI. Conducted ad-hoc SQL analysis to support supply chain decision-making."
+    }
+  ];
+
+  const projects = [
+    {
+      id: 1,
+      title: "Customer Churn Prediction",
+      category: "Python",
+      image: "
